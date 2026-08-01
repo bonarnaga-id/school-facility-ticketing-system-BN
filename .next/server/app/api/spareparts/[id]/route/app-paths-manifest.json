@@ -1,0 +1,3 @@
+{
+  "/api/spareparts/[id]/route": "app/api/spareparts/[id]/route.js"
+}

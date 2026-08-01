@@ -1,0 +1,3 @@
+{
+  "/api/preventive/[id]/route": "app/api/preventive/[id]/route.js"
+}
